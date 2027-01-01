@@ -5,7 +5,7 @@ on:
 
 jobs:
   publish:
-    if: github.repository == 'Minestom-United/entrypoint' && github.ref == 'refs/heads/main'
+    if: github.repository == 'Minestom-United/entrypoint' # && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
