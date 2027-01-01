@@ -1,9 +1,9 @@
 [versions]
-minestom = "2026.08.16-26.2"
-lombok = "9.5.0"
+minestom = "2026.12.17a-26.4.1"
+lombok = "9.8.3"
 shadow = "9.6.1"
-slf4j = "2.0.18"
-spotless = "8.10.0"
+slf4j = "2.0.20"
+spotless = "8.12.0"
 publishing = "0.37.0"
 common-config = "0.0.3"
 
